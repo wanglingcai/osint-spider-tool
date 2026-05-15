@@ -1,0 +1,12 @@
+# 数据文件
+*.csv
+*.zip
+
+# Python 缓存
+__pycache__/
+*.pyc
+.env
+
+# Playwright 浏览器用户数据与缓存
+.playwright_*_profile/
+debug_weibo_pages/
